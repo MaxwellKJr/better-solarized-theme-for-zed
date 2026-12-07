@@ -1,0 +1,7 @@
+id = "better-solarized"
+name = "Better Solarized"
+version = "1.0.0"
+schema_version = 1
+authors = ["MaxwellKJr"]
+description = "A Solarized theme for Zed, inspired by the Better Solarized theme for VS Code."
+repository = "https://github.com/your-name/my-zed-extension"
